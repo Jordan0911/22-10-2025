@@ -4,7 +4,7 @@
     {
         static bool Special(int s) { 
 
-            if(s%2==0)
+            if(s % 2==0 && s % 3 == 0)
             {
                 return true; 
         
